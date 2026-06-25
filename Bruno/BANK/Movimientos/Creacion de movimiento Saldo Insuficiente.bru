@@ -1,0 +1,24 @@
+meta {
+  name: Creacion de movimiento Saldo Insuficiente
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8082/api/movimientos
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "numeroCuenta": "478758",
+    "tipoMovimiento": "RETIRO",
+    "valor": 10000
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,30 @@
+meta {
+  name: Actualizar cliente
+  type: http
+  seq: 1
+}
+
+put {
+  url: http://localhost:8081/api/clientes/CLI001
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "clienteId": "CLI001",
+    "nombre": "Juan Carlos Herrera Actualizado",
+    "genero": "Masculino",
+    "edad": 36,
+    "identificacion": "123456789",
+    "direccion": "Caldas",
+    "telefono": "3111111111",
+    "password": "12345",
+    "estado": true
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

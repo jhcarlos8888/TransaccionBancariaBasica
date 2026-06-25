@@ -1,0 +1,24 @@
+meta {
+  name: Creacion de movimiento Deposito
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8082/api/movimientos
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "numeroCuenta": "478758",
+    "tipoMovimiento": "DEPOSITO",
+    "valor": 500
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,30 @@
+meta {
+  name: Crear Cliente
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8081/api/clientes
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "clienteId": "CLI001",
+    "nombre": "Juan Carlos Herrera",
+    "genero": "Masculino",
+    "edad": 35,
+    "identificacion": "123456789",
+    "direccion": "Manizales",
+    "telefono": "3001234567",
+    "password": "12345",
+    "estado": true
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

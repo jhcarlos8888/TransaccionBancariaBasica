@@ -1,0 +1,24 @@
+meta {
+  name: Actualizar registro de cuenta
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:8082/api/cuentas/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    
+    "tipoCuenta": "AHORROS",
+    "estado": true
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

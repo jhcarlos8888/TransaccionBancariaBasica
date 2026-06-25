@@ -1,0 +1,22 @@
+meta {
+  name: Obtener reporte por fecha
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8082/api/reportes?clienteId=CLI001&fechaInicio=2026-06-01&fechaFin=2026-06-30
+  body: none
+  auth: inherit
+}
+
+params:query {
+  clienteId: CLI001
+  fechaInicio: 2026-06-01
+  fechaFin: 2026-06-30
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
